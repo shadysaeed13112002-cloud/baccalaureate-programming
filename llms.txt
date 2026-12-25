@@ -1,0 +1,42 @@
+# البرمجة والذكاء الاصطناعي - الصف الثاني الثانوي بكالوريا | م. شادي سعيد (Eng. Shady Saeed)
+
+> شرح منهج البرمجة والذكاء الاصطناعي للصف الثاني الثانوي بكالوريا مع م. شادي سعيد: 14 درس PDF وحل التقييمات، عربي ولغات. للتواصل واتساب 01004377503.
+>
+> All 14 Programming and Artificial Intelligence lessons for Baccalaureate Year 2 (Egypt) with assessment answers, in English and Arabic, by Eng. Shady Saeed. WhatsApp 01004377503.
+
+WhatsApp: https://wa.me/201004377503 (01004377503)
+
+## الدروس بالعربي
+
+- [1.1 تطور تكنولوجيا المعلومات والتحول الاجتماعي](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/information-technology-evolution/): إزاي الكمبيوتر اتطور من جهاز بحجم أوضة في الأربعينيات لحد الحوسبة السحابية، وإيه اللي اتغير في حياتنا بسببه.
+- [1.2 كيف يعمل الذكاء الاصطناعي](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/how-artificial-intelligence-works/): الفرق بين الذكاء الاصطناعي والتعلم الآلي والتعلم العميق والذكاء الاصطناعي التوليدي، وإزاي الكمبيوتر بيتعلم من البيانات.
+- [1.3 الذكاء الاصطناعي في الحياة اليومية والصناعة](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/ai-in-daily-life-and-industry/): تطبيقات الذكاء الاصطناعي في الموبايل والصحة والزراعة والصناعة، ونقاط قوته، وإمتى ما نعتمدش عليه لوحده.
+- [1.4 القضايا الأخلاقية للذكاء الاصطناعي](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/ai-ethics/): التحيز الخوارزمي وأسبابه، والفرق بين المسؤولية والمساءلة والشفافية، وحماية الخصوصية في عصر الذكاء الاصطناعي.
+- [2.1 تقنيات التشفير والمصادقة](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/encryption-and-authentication/): إزاي HTTPS وTLS بيحموا بياناتك، والفرق بين التشفير المتماثل وغير المتماثل، وعوامل المصادقة.
+- [2.2 تصميم أمن الشبكات](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/network-security-design/): جدار الحماية وVPN والمنطقة منزوعة السلاح DMZ، وإزاي نجمعهم في دفاع متعدد الطبقات.
+- [2.3 الاستجابة للحوادث وإدارة المخاطر](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/incident-response-and-risk-management/): المراحل الستة للاستجابة للحوادث الأمنية بالترتيب، وإزاي نحسب درجة الخطر.
+- [3.1 البنية العامة لتطبيقات الويب](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/web-application-structure/): المكونات الثلاثة لأي تطبيق ويب: الواجهة الأمامية والخلفية وقاعدة البيانات، وإيه اللي بيحصل لما تدوس بحث.
+- [3.2 طرق الاتصال في تطبيقات الويب](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/web-communication-methods/): العميل والخادم، وHTTP وHTTPS، وGET وPOST، وأكواد الحالة 200 و404 و500، والـ API بمثال المطعم.
+- [3.3 أساسيات تكنولوجيا الواجهة الأمامية](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/frontend-fundamentals/): HTML وCSS وJavaScript بمثال البيت، والتصميم المتجاوب، والفرق بين المكتبة وإطار العمل.
+- [4.1 أنواع الوسائط وخصائصها](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/types-of-media/): التلفزيون والراديو والجريدة والموقع والسوشيال ميديا: مين يناسب إيه، وإزاي تختار الوسيط الصح.
+- [4.2 تصميم المعلومات وتجربة المستخدم للمواقع](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/information-design-and-ux/): تجربة المستخدم UX، وشخصية المستخدم Persona، والـ Wireframe، ومبادئ التصميم الأربعة CRAP.
+- [4.3 أساليب تقييم المواقع الإلكترونية](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/website-evaluation-methods/): التقييم الكمي والنوعي، ومعدل الارتداد ومعدل التحويل بالقوانين والأمثلة، واختبار A/B.
+- [4.4 عملية التحسين التكراري للمواقع](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/iterative-website-improvement/): دورة PDCA ومراحل التفكير التصميمي الخمسة، وليه الموقع عمره ما بيخلص من أول نسخة.
+
+## Lessons in English
+
+- [1.1 Information Technology Evolution and Social Transformation](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/information-technology-evolution/): How computers went from room-sized machines in the 1940s to cloud computing, and how that changed daily life.
+- [1.2 How Artificial Intelligence Works](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/how-artificial-intelligence-works/): The difference between AI, machine learning, deep learning and generative AI, and how a computer learns from data.
+- [1.3 Artificial Intelligence in Daily Life and Industry](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/ai-in-daily-life-and-industry/): Uses of AI in phones, health, farming and industry, what it is good at, and when it should not be trusted alone.
+- [1.4 Ethical Issues of Artificial Intelligence](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/ai-ethics/): Algorithmic bias and its causes, the difference between responsibility, accountability and transparency, and protecting privacy.
+- [2.1 Encryption and Authentication Techniques](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/encryption-and-authentication/): How HTTPS and TLS protect data, symmetric versus asymmetric encryption, and authentication factors.
+- [2.2 Network Security Design](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/network-security-design/): Firewalls, VPNs and the demilitarized zone (DMZ), and how they combine into layered defense.
+- [2.3 Incident Response and Risk Management](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/incident-response-and-risk-management/): The six phases of security incident response in order, and how to calculate a risk score.
+- [3.1 General Structure of Web Applications](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/web-application-structure/): The three parts of any web application: frontend, backend and database, and what happens when you press Search.
+- [3.2 Communication Methods in Web Applications](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/web-communication-methods/): Client and server, HTTP and HTTPS, GET and POST, status codes 200, 404 and 500, and APIs explained with a restaurant.
+- [3.3 Fundamentals of Frontend Technology](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/frontend-fundamentals/): HTML, CSS and JavaScript explained with a house, responsive design, and libraries versus frameworks.
+- [4.1 Types of Media and Their Characteristics](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/types-of-media/): Television, radio, newspapers, websites and social media: what each suits, and how to choose the right medium.
+- [4.2 Information Design and User Experience for Websites](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/information-design-and-ux/): User experience (UX), personas, wireframes and the four CRAP design principles.
+- [4.3 Website Evaluation Methods](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/website-evaluation-methods/): Quantitative and qualitative evaluation, bounce rate and conversion rate with formulas and examples, and A/B testing.
+- [4.4 Iterative Improvement of Websites](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/iterative-website-improvement/): The PDCA cycle, the five stages of design thinking, and why a website is never finished in its first version.
+
