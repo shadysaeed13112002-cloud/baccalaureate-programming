@@ -7,7 +7,7 @@ https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/
 
 ## الملفات
 
-- `index.html` و`en/index.html`: الصفحة الرئيسية بالعربي والإنجليزي.
+- `index.html` و`en/index.html`: الصفحة الرئيسية لطالب العربي ولطالب اللغات.
 - `lessons/` و`en/lessons/`: صفحة لكل درس فيها ملخص وأسئلة ولينك الشرح ولينك الحل.
 - `assets/`: شكل صفحات الدروس، وصور المعاينة اللي بتظهر لما اللينك يتبعت.
 - `sitemap.xml`: خريطة الموقع لجوجل وبينج. `llms.txt`: ملخص الموقع لأدوات الذكاء الاصطناعي.
