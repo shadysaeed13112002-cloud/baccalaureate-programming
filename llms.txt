@@ -1,8 +1,8 @@
 # البرمجة والذكاء الاصطناعي - الصف الثاني الثانوي بكالوريا | م. شادي سعيد (Eng. Shady Saeed)
 
-> شرح منهج البرمجة والذكاء الاصطناعي للصف الثاني الثانوي بكالوريا مع م. شادي سعيد: 14 درس PDF وحل التقييمات والمراجعة النهائية، عربي ولغات. للتواصل واتساب 01004377503.
+> شرح منهج البرمجة والذكاء الاصطناعي للصف الثاني الثانوي بكالوريا مع م. شادي سعيد: 14 درس PDF وحل التقييمات والمراجعة النهائية وبنك أسئلة، عربي ولغات. واتساب 01004377503.
 >
-> All 14 Programming and Artificial Intelligence lessons for Baccalaureate Year 2 language schools (لغات) in Egypt, in English, with assessment answers and a final revision, by Eng. Shady Saeed. WhatsApp 01004377503.
+> All 14 Programming and Artificial Intelligence lessons for Baccalaureate Year 2 language schools (لغات) in Egypt, in English, with assessment answers, a final revision and a question bank, by Eng. Shady Saeed. WhatsApp 01004377503.
 
 WhatsApp: https://wa.me/201004377503 (01004377503)
 
@@ -23,6 +23,7 @@ WhatsApp: https://wa.me/201004377503 (01004377503)
 - [4.3 أساليب تقييم المواقع الإلكترونية](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/website-evaluation-methods/): التقييم الكمي والنوعي، ومعدل الارتداد ومعدل التحويل بالقوانين والأمثلة، واختبار A/B.
 - [4.4 عملية التحسين التكراري للمواقع](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/lessons/iterative-website-improvement/): دورة PDCA ومراحل التفكير التصميمي الخمسة، وليه الموقع عمره ما بيخلص من أول نسخة.
 - [المراجعة النهائية للترم الأول](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/#revision): مذكرة PDF من 40 صفحة فيها الـ 14 درس: https://drive.google.com/file/d/1rey5oV1aSE-6jyFfo-3J8OVpGdRX2RHh/view
+- [بنك أسئلة الترم الأول](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/#revision): 430 سؤال على الـ 14 درس: 320 اختياري و110 مقالي: https://drive.google.com/file/d/18INjUrzrnk0qIXuNhwDYR_IDvxeDXOeh/view
 
 ## Lessons in English
 
@@ -41,4 +42,5 @@ WhatsApp: https://wa.me/201004377503 (01004377503)
 - [4.3 Website Evaluation Methods](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/website-evaluation-methods/): Quantitative and qualitative evaluation, bounce rate and conversion rate with formulas and examples, and A/B testing.
 - [4.4 Iterative Improvement of Websites](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/lessons/iterative-website-improvement/): The PDCA cycle, the five stages of design thinking, and why a website is never finished in its first version.
 - [Final Revision, First Term](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/#revision): A 40-page PDF covering all 14 lessons: https://drive.google.com/file/d/1PzNzOzifh0MP4ruHx9L4Fh_WoqGcE6Fp/view
+- [Question Bank, First Term](https://shadysaeed13112002-cloud.github.io/baccalaureate-programming/en/#revision): 430 questions on all 14 lessons: 320 multiple choice and 110 essay: https://drive.google.com/file/d/13sRW8MUMyzdIVVkBMBsR0XbKvOnD9NW-/view
 
